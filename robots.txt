@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://akashsolanki.com/sitemap.xml
